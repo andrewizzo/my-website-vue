@@ -1,13 +1,11 @@
 <script setup lang="ts">
-import Navbar from './components/navbar.vue';
+import Home from './Home.vue';
 
 
 </script>
 
 <template>
-  <section>
-    <Navbar/>
-  </section>
+    <Home/>
 </template>
 
 <style >
