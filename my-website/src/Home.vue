@@ -14,12 +14,16 @@
         <div>
             <Info/>
         </div>
+        <div>
+            <Skills />
+        </div>
     </section>
 </template>
 
 <script setup lang="ts">
 import Info from './components/Info.vue';
 import Navbar from './components/Navbar.vue';
+import Skills from './components/Skills.vue';
 
 
 </script>
