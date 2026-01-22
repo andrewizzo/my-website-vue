@@ -10,6 +10,14 @@
   background-repeat: no-repeat;
   background-position: center;
 }
+.image-background-info{
+  background-image: url('./assets/img/image-background-info.jpg');
+  height: 100vh;
+  width: 100%;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
 
 .hover-border:hover{
     border: 2px solid #ff0000;

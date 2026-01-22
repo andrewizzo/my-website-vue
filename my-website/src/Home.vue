@@ -11,10 +11,14 @@
                 <span>JUNIOR <span class="text-red">FRONT-END</span> DEVELOPER</span>
             </div>
         </div>
+        <div>
+            <Info/>
+        </div>
     </section>
 </template>
 
 <script setup lang="ts">
+import Info from './components/Info.vue';
 import Navbar from './components/Navbar.vue';
 
 
